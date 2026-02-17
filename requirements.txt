@@ -1,0 +1,19 @@
+# ─────────────────────────────────────────────
+#  J.A.R.V.I.S. — Python Dependencies
+#  Install with: pip install -r requirements.txt
+# ─────────────────────────────────────────────
+
+# Speech recognition (Google Speech API backend)
+SpeechRecognition==3.10.4
+
+# Microphone input / audio stream
+PyAudio==0.2.14
+
+# Text-to-speech (offline, no API key required)
+pyttsx3==2.90
+
+# OpenAI API client
+openai==1.30.5
+
+# Load API keys from .env file
+python-dotenv==1.0.1
